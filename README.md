@@ -1,1 +1,3 @@
-# RHP-ota-development
+# RHP OTA Development
+
+Development OTA release storage.
